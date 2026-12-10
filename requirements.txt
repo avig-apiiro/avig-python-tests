@@ -6,3 +6,5 @@ grpcio==1.82.1
 grpcio-tools==1.82.1
 protobuf==7.35.1
 googleapis-common-protos==1.75.0
+cryptography==51.0.1
+liboqs-python==0.16.0.2
